@@ -1,12 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace MiniBank.Domain.Enums;
 
-namespace MiniBank.Domain.Enums
+public enum TransferStatus
 {
-    internal enum TransferStatus
-    {
-        terminé,
-        echoué
-    }
+    Completed,
+    Failed
 }

@@ -43,3 +43,33 @@ public class UnderageCustomerException : DomainException
     public UnderageCustomerException()
         : base("Un client mineur ne peut pas ouvrir de compte.") { }
 }
+
+public class InvalidCustomerException : DomainException
+{
+    public InvalidCustomerException(string message) : base(message) { }
+}
+
+public class InvalidAccountException : DomainException
+{
+    public InvalidAccountException(string message) : base(message) { }
+}
+
+public class InvalidAccountStateException : DomainException
+{
+    public InvalidAccountStateException(string message) : base(message) { }
+}
+
+public class InvalidTransferException : DomainException
+{
+    public InvalidTransferException(string message) : base(message) { }
+}
+
+public class InvalidBeneficiaryException : DomainException
+{
+    public InvalidBeneficiaryException(string message) : base(message) { }
+}
+
+public class InvalidAuditLogException : DomainException
+{
+    public InvalidAuditLogException(string message) : base(message) { }
+}

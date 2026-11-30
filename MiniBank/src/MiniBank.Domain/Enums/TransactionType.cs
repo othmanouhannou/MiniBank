@@ -1,15 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace MiniBank.Domain.Enums;
 
-namespace MiniBank.Domain.Enums
+public enum TransactionType
 {
-    internal enum TransactionType
-    {
-        depot,
-        retrait,
-        virement_reçu,
-        virement_envoyé
-
-    }
+    Deposit,
+    Withdrawal,
+    TransferReceived,
+    TransferSent
 }

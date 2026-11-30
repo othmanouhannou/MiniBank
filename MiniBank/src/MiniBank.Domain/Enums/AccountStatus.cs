@@ -4,11 +4,11 @@ using System.Text;
 
 namespace MiniBank.Domain.Enums
 {
-    internal enum AccountStatus
+    public enum AccountStatus
     {
         Active,
-        Inactive,
-        closed
+        Frozen,
+        Closed
 
     }
 }
