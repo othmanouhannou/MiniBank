@@ -29,12 +29,14 @@ public class Account
 
         if (string.IsNullOrWhiteSpace(iban))
             throw new InvalidAccountException("L'IBAN du compte est obligatoire.");
+        //supprimer les espaces et mettre en majuscule pour normaliser l'IBAN
+        var normalizedIban = iban.Replace(" ", "").ToUpperInvariant();
 
         return new Account
         {
             Id = Guid.NewGuid(),
             CustomerId = customer.Id,
-            Iban = iban.Trim(),
+            Iban = normalizedIban,
             Balance = 0m,
             Status = AccountStatus.Active,
             CreatedAt = DateTime.UtcNow
